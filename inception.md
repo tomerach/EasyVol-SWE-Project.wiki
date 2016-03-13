@@ -15,7 +15,7 @@ We use a hybrid of waterfall and Scrum software development processes.
 We will separate the work into 2 teams "Logical side team" and "GUI side team". We will agree on a contract (same interface) and start to work in parallel.
 We'll start on creating the basic GUI functionality as mentioned in the "Initial Feature List" and passing the data from the user form to the DB.
 
-**** Planning & Gantt
+**Planning & Gantt**
 ![Use Case](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/Pics/EasyVol%20Plan.PNG)
 
 ### Risk Management
