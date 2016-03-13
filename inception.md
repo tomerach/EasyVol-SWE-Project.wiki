@@ -29,7 +29,7 @@ We use a hybrid of waterfall and Scrum processes, but this is only because the c
 
 ### Initial Architecture
 
-![Deployment Diagram](http://agilemodeling.com/images/models/freeForm.JPG)
+![Use Case](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/Pics/UseCase.png)
 
 
 
