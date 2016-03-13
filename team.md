@@ -1,20 +1,23 @@
 # Team Page
 
 ## Team Members
-<a href="https://github.com/torvalds">
+<a href="https://github.com/amitayben">
 <img src="https://github.com/tomerach/EasyVol-SWE-Project/blob/master/Pics/Team%20Pics/Amitay.jpg" width="100" height="100">
-<a href="https://github.com/douglascrockford">
+<a href="https://github.com/tomerach">
 <img src="https://github.com/tomerach/EasyVol-SWE-Project/blob/master/Pics/Team%20Pics/Tomer.jpg" width="100" height="100">
-<a href="https://github.com/jeresig">
+<a href="https://github.com/itaysaidoff">
 <img src="https://github.com/tomerach/EasyVol-SWE-Project/blob/master/Pics/Team%20Pics/Itay.jpg" width="100" height="100">
-<a href="https://github.com/schacon">
+<a href="https://github.com/aryeko">
 <img src="https://github.com/tomerach/EasyVol-SWE-Project/blob/master/Pics/Team%20Pics/Arye.jpg" alt="Scott Chacon" width="100" height="100">
-<sup>1</sup>
+<sup></sup>
 
 ## Team Diversity
-We are 4 man and 1 woman, our age range is 28, Linus do not use Mac...
+We are 4 man with different ways.
+Itay believes that Mac is better, Amitay is a man of values, Tomer is a leader and Arye is a sales man.
 
 ## Client
+Our product is about making volunteering easier, efficient and by that - more attractive.
+Our client 
 
 ### Other stakeholders in the project
 - Course team
