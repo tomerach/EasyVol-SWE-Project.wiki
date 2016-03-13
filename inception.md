@@ -1,13 +1,18 @@
 # Project Inception / Planning Page
 
 ### Process
-We use a hybrid of waterfall and Scrum processes, but this is only because the course team forced us. In reallife we are [hackers](https://vimeo.com/110554082) who don't need all of that :-)
+We use a hybrid of waterfall and Scrum software development processesץ
 
 ### Initial Feature List
 
-0.
+0.Organization Registration.
+0.Volunteer Registration.
+0.Student Registration.
 
 ### Initial Planning
+
+We will separate the work into 2 teams "Logical side team" and "GUI side team". We will agree on a contract (same interface) and start to work in parallel.
+We'll start on creating the basic GUI functionality as mentioned in the "Initial Feature List" and passing the data from the user form to the DB.
 
 ### Risk Management
 
