@@ -5,9 +5,9 @@ We use a hybrid of waterfall and Scrum software development processesץ
 
 ### Initial Feature List
 
-0.Organization Registration.
-0.Volunteer Registration.
-0.Student Registration.
+0. Organization Registration.
+0. Volunteer Registration.
+0. Student Registration.
 
 ### Initial Planning
 
