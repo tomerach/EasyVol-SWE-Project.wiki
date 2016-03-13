@@ -28,9 +28,9 @@ Our client "The Social Services Department" asked for a product that about makin
 0. **Quality** - Achieve the highest standards of excellence!
 
 ## Team Communication
-We discuss development at our [gitter channel](https://gitter.im/jce-il/se-class/2016b)
+Our team will conducts meetings and day-to-day interactions using our [gitter channel](https://gitter.im/tomerach/EasyVol-SWE-Project?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge), Whatsapp group and emails.
 
-Please post suggestions and bug report as issues. You can also use the tag 'ourproject' at stackoverflow...
+Please post suggestions and bug report as issues at our mail: tomera90@gmail.com. You can also use the tag 'ourproject' at stackoverflow...
 
 
 <sup>1</sup> [followers:>=1000](https://github.com/search?o=desc&p=2&q=followers%3A%3E%3D1000&ref=searchresults&s=followers&type=Users)@github
