@@ -20,7 +20,7 @@ Our client "The Social Services Department" asked for a product that about makin
 
 ### Other stakeholders in the project
 [robi-y](https://github.com/robi-y) |
-[Itamar Shariffi](https://github.com/itaysaidoff)
+[Itamar Shariffi]()
 
 ## Team Values
 
