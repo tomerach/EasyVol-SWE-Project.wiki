@@ -23,9 +23,9 @@ Our client "The Social Services Department" asked for a product that about makin
 
 ## Team Values
 
-0. A
-0. B
-0. C
+0. **Customer Orientation** - Listen and respond to our costumers, suppliers and stakeholders.
+0. **Results Orientation** - Set challenging and competitive goals.
+0. **Quality** - Achieve the highest standards of excellence!
 
 ## Team Communication
 We discuss development at our [gitter channel](https://gitter.im/jce-il/se-class/2016b)
