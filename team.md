@@ -19,7 +19,8 @@ Itay believes that Mac is better, Amitay is a man of values, Tomer is a leader a
 Our client "The Social Services Department" asked for a product that about making volunteering easier, efficient and by that - more attractive.
 
 ### Other stakeholders in the project
-- Course team
+[robi-y](https://github.com/robi-y) |
+[Itamar Shariffi](https://github.com/itaysaidoff)
 
 ## Team Values
 
