@@ -8,6 +8,7 @@ We use a hybrid of waterfall and Scrum software development processesץ
 0. Organization Registration.
 0. Volunteer Registration.
 0. Student Registration.
+> The "Pairing Function" will be held for later implementation.
 
 ### Initial Planning
 
