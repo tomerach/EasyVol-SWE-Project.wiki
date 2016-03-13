@@ -16,7 +16,7 @@ We are 4 man with different ways.
 Itay believes that Mac is better, Amitay is a man of values, Tomer is a leader and Arye is a sales man.
 
 ## Client
-Our client "The Social Services Department" asked for a product that about making volunteering easier, efficient and by that - more attractive.
+Our client _**"The Social Services Department"**_ asked for a product that about making volunteering easier, efficient and by that - more attractive.
 
 ### Other stakeholders in the project
 [robi-y](https://github.com/robi-y) |
