@@ -23,6 +23,9 @@ We'll start on creating the basic GUI functionality as mentioned in the "Initial
 | 2 | New Technology | Medium | Take an online Mean course<br/> Build Prototype |
 | 3 | New Team | Low | Diversity will help us overcome problems |
 
+## Project's Plan Status
+![Use Case](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/Pics/EasyVol%20Plan.PNG)
+
 ## Development
 
 ### Tools
@@ -36,5 +39,4 @@ Our willing is to _"keep it simple"_. We will use Object Oriented Approach to ke
 ### Initial Architecture
 
 ![Use Case](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/Pics/UseCase.png)
-
 
