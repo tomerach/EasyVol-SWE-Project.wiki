@@ -1,7 +1,7 @@
 # Project Inception / Planning Page
 
 ### Process
-We use a hybrid of waterfall and Scrum software development processesץ
+We use a hybrid of waterfall and Scrum software development processes.
 
 ### Initial Feature List
 
