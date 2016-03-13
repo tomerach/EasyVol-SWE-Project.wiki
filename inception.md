@@ -25,16 +25,15 @@ We'll start on creating the basic GUI functionality as mentioned in the "Initial
 ## Development
 
 ### Tools
-
+MEAN.io Software stack in combination with "regular" html5, js, and css.
 ### Deployment
-
+cPanel / Azure servers
 ### Version Control
-
+We will use GitHub for version control
 ### Coding Convention
-
+Our willing is to _"keep it simple"_. We will use Object Oriented Approach to keep the code simple and clear.
 ### Initial Architecture
 
 ![Use Case](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/Pics/UseCase.png)
-
 
 
