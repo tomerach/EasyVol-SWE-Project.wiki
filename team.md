@@ -24,9 +24,9 @@ Our client "The Social Services Department" asked for a product that about makin
 
 ## Team Values
 
-0. **Customer Orientation** - Listen and respond to our costumers, suppliers and stakeholders.
-0. **Results Orientation** - Set challenging and competitive goals.
-0. **Quality** - Achieve the highest standards of excellence!
+0. **_"Customer Orientation"_** - Listen and respond to our costumers, suppliers and stakeholders.
+0. **_"Results Orientation_"** - Set challenging and competitive goals.
+0. **_"Quality"_** - Achieve the highest standards of excellence!
 
 ## Team Communication
 Our team will conducts meetings and day-to-day interactions using our [gitter channel](https://gitter.im/tomerach/EasyVol-SWE-Project?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge), Whatsapp group and emails.
