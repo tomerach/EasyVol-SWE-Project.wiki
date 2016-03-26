@@ -1,7 +1,7 @@
 # SRS - Software Requirements Specification
 
 ### SRS Document: 
-[link](http://jce-il.github.io/se-class/project/se-proj03-srs-template.docx)
+[EasyVol's SRS File v1.0](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/se-proj03-srs-EasyVol.docx)
 
 ### Prototype & Risk Status 
 
