@@ -22,9 +22,11 @@ We'll start on creating the basic GUI functionality as mentioned in the "Initial
 
 |   | Risk | Severity | Response |
 |---|------|----------|----------|
-| 1 | Competitors | High | Work first on new feature |
-| 2 | New Technology | Medium | Take an online Mean course<br/> Build Prototype |
-| 3 | New Team | Low | Diversity will help us overcome problems |
+| 1 | Team member quits| High | We will design the development process to be as modular as it can be and in such a scenario we will separate his assignments between the rest of the team |
+| 2 | Wrong assessments about development schedule | High | We will review similar projects and work through their assessments  |
+| 3 | Client's requirements change | High| We will emphasize the consequences of such a scenario to our client in order to make the first requirements to be as solid as it can be |
+| 4 | The application can't find a perfect match | Medium | We will build hierarchical tree that will describe the relations between each specialization (Inheritance) and by that we'll make a good estimation |
+
 
 ## Development
 
