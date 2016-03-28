@@ -34,7 +34,7 @@ The volunteers coordinator will be able to sign in to the service dashboard with
 ![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/Diagrams/Start%20Volunteering%20seq.png)
 
 **<u>Add Organization</U>**
-![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/Diagrams/Add%20organiation%20Seq.png)
+![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/Diagrams/Add%20Organiation%20Seq.png)
 ### Persistence
 
 ### Non-functional Requirements
