@@ -29,7 +29,7 @@ The volunteers coordinator will be able to sign in to the service dashboard with
 ![Loading....](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/Diagrams/DeploymentDiagram.png)
 ### CRC Cards & Class Diagrams
 ![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/Diagrams/CRC%20Diagram.PNG)
-### Behaviour : Sequence and/or State Diagrams
+### Behaviour : Sequence Diagrams
 **<u>Start Volunteering</U>**
 ![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/Diagrams/Start%20Volunteering%20seq.png)
 
