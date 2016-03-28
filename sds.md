@@ -2,8 +2,8 @@
 The SDS document is the guideline for the implementation of our product. This document will serve us during the process of implementing software solutions to the up-coming problems in this SW project.
 
 ## Document Goals
-* To describe our software stracture.
-* To describe our product SW components
+* To describe the software structure.
+* To describe the software components
 * To describe the relations between each component in our product.
 * To set a proper infrastructure for the future development.
 * To enlighten the flow of our software.
@@ -11,7 +11,18 @@ The SDS document is the guideline for the implementation of our product. This do
 * To serve as a basis for the future software testing
 
 ### Main Product Features
-TINDER
+**1. <u>Register for volunteering</u>**
+
+Any user can register for volunteering by applying a simple form where he requests to fill his basic details in addition to his specializations.
+A student will be able to add his academic institute name, his area of study and a scholarship details.
+
+**2. <u>Sign in to the dashboard as an admin</u>**
+
+The volunteers coordinator will be able to sign in to the service dashboard with supreme permissions. The admin dashboard view will supply a dedicated features that includes:
+* Add, Edit or delete a non-profit organization to/from the DB and specify it's requirements.
+* Add, Edit or delete a volunteer to/from the DB and specify it's specializations.
+* Find the best match of a volunteer to an organization while considering the specializations of a volunteer and the requirements of an organization as well.
+
 ## UML Diagrams
 
 ### Deployment Diagrams
