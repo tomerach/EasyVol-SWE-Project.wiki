@@ -20,7 +20,7 @@ Our client _**"The Social Services Department"**_ asked for a product that about
 
 ### Other stakeholders in the project
 [robi-y](https://github.com/robi-y) |
-[Itamar Shariffi]()
+[Itamar Shariffi](https://github.com/ItamarShDev)
 
 ## Team Values
 
@@ -31,4 +31,4 @@ Our client _**"The Social Services Department"**_ asked for a product that about
 ## Team Communication
 Our team will conducts meetings and day-to-day interactions using our [gitter channel](https://gitter.im/tomerach/EasyVol-SWE-Project?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge), Whatsapp group and emails.
 
-Please post suggestions and bug report as issues at our mail: tomera90@gmail.com.
+Please post suggestions and bug report as issues at our mail: easyvol.mevaseret@gmail.com.
