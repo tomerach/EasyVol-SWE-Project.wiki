@@ -63,4 +63,4 @@ TODO: Add an ERD.
 
 ## Related Documentation
 - [Risk Management](./inception#risk-management)
-- [[user manual]]
+- [[User Manual]]
