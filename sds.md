@@ -36,10 +36,30 @@ The volunteers coordinator will be able to sign in to the service dashboard with
 **<u>Add Organization</U>**
 ![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/Diagrams/Add%20Organiation%20Seq.png)
 ### Persistence
-
+TODO: Add an ERD.
 ### Non-functional Requirements
+* Simple GUI.
+* Registration questionnaire for volunteers.
+* Registration questionnaire for students.
+* Registration questionnaire for organizations.
+* Editable area for future messages from the coordinator.
+* Web server with Oracle SQL DB.
+* Admin control panel in the EasyVol WebApp
+* Organization control panel in the EasyVol WebApp
+* Automatic mailing system for birthday blessing.
+* The volunteer & student registration page should be available to any user.
+* The organization registration page should be available only to the admin.
 
 ### Initial Test Plan
+* Try to register for volunteering as volunteer.
+* Try to register for volunteering as student.
+* Try to connect as admin.
+* Try to add an organization.
+* Try to assign a volunteer to an organization.
+* Try to assign an organization to a volunteer.
+* Try to send an email from the system to volunteer and organization.
+* Try to remove a volunteer.
+* Try to remove an organization.
 
 ## Related Documentation
 - [Risk Management](./inception#risk-management)
