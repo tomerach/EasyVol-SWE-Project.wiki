@@ -1,4 +1,0 @@
-### Team Page
-
-***
-## Team Members
