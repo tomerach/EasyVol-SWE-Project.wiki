@@ -28,15 +28,21 @@ The volunteers coordinator will be able to sign in to the service dashboard with
 ### Deployment Diagrams
 ![Loading....](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/Diagrams/DeploymentDiagram.png)
 ### CRC Cards & Class Diagrams
+* **<u>CRC Cards</U>**
 ![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/Diagrams/CRC%20Diagram.PNG)
+* **<u>Class Diagram</U>**
+![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/Diagrams/ClassDiagram.png)
+
 ### Behaviour : Sequence Diagrams
-**<u>Start Volunteering</U>**
+* **<u>Start Volunteering</U>**
 ![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/Diagrams/Start%20Volunteering%20seq.png)
 
-**<u>Add Organization</U>**
+* **<u>Add Organization</U>**
 ![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/Diagrams/Add%20Organiation%20Seq.png)
+
 ### Persistence
 TODO: Add an ERD.
+
 ### Non-functional Requirements
 * Simple GUI.
 * Registration questionnaire for volunteers.
