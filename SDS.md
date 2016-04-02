@@ -41,7 +41,8 @@ The volunteers coordinator will be able to sign in to the service dashboard with
 ![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/Diagrams/Add%20Organiation%20Seq.png)
 
 ### Persistence
-TODO: Add an ERD.
+* **<u>ERD Diagram</U>**
+![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/Diagrams/ERD.png)
 
 ### Non-functional Requirements
 * Simple GUI.
