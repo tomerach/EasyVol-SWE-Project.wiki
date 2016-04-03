@@ -12,7 +12,7 @@ Thats all! you are in ;)
 * **Organizations -** You can register by contacting the volunteers coordinator through EasyVol, the coordinator will set an interview and will register you in EasyVol.
 
 ### login
-The login is available by clicking ![login button](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/Pics/loginBtn.PNG) in the head of the page. your credentials will redirect you to the relevant dashboard.<br/>
+The login is available by clicking ![login button](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/Docs/WebAppDocs/Pics/loginBtn.PNG) in the head of the page. your credentials will redirect you to the relevant dashboard.<br/>
 **- Available for the volunteers coordinator and organizations only.**
 
 ### Report a bug
