@@ -1,6 +1,8 @@
 # Iteration 0 ZFR
 
 ## Introduction
+This document defines the manner required for further development project. 
+ZFR focus on organize the management and infrastructure aspects without product supply.
 
 ## Product Backlog
  * [Product Backlog](https://github.com/tomerach/EasyVol-SWE-Project/issues)
