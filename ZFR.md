@@ -13,7 +13,7 @@ ZFR focus on organize the management and infrastructure aspects without product 
 ## Product Documentation
  * [README](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/README.md)
  * [User Manual](https://github.com/tomerach/EasyVol-SWE-Project/wiki/user-manual)
- * [Developer Manual](https://github.com/tomerach/EasyVol-SWE-Project/wiki/)
+ * [Developer Manual](https://github.com/tomerach/EasyVol-SWE-Project/wiki/Developer-Manual)
  
 
 ## Prototype
