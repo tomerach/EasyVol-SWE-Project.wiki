@@ -15,3 +15,6 @@ The main goal of the iteration is to create a dashboard for an organization and 
 - [ ] [#19](https://github.com/tomerach/EasyVol-SWE-Project/issues/19)
 - [ ] [#27](https://github.com/tomerach/EasyVol-SWE-Project/issues/27)
 - [ ] [#31](https://github.com/tomerach/EasyVol-SWE-Project/issues/31)
+
+### Next iteration
+* [Iteration 2](https://github.com/tomerach/EasyVol-SWE-Project/wiki/Iter-2)
