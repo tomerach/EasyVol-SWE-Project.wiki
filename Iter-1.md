@@ -1,4 +1,4 @@
-# Iteration 1 - MVP
+# Iteration 1 - Admin - MVP
 
 ## User Story
 The main goal of the iteration is to create a dashboard for an Administrator and implement some features in it:
