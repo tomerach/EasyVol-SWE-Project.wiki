@@ -5,16 +5,20 @@ The main goal of the iteration is to create a dashboard for an Administrator and
 * Create an organization questionnaire
 * Create a volunteer questionnaire and list
 * Create an Admin Dashboard
+* Create the server side framework
+* Save\delete logon session data
 * Translate the whole Web App to Hebrew
 
 ### Related Issues/Tasks
-- [ ] [#5](https://github.com/tomerach/EasyVol-SWE-Project/issues/5)
-- [ ] [#14](https://github.com/tomerach/EasyVol-SWE-Project/issues/14)
-- [ ] [#15](https://github.com/tomerach/EasyVol-SWE-Project/issues/15)
-- [ ] [#21](https://github.com/tomerach/EasyVol-SWE-Project/issues/21)
-- [ ] [#22](https://github.com/tomerach/EasyVol-SWE-Project/issues/22)
-- [ ] [#27](https://github.com/tomerach/EasyVol-SWE-Project/issues/27)
-- [ ] [#31](https://github.com/tomerach/EasyVol-SWE-Project/issues/31)
+- [ ] [#5 - Create an admin dashboard GUI ](https://github.com/tomerach/EasyVol-SWE-Project/issues/5)
+- [ ] [#14 - Create a volunteer questionnaire](https://github.com/tomerach/EasyVol-SWE-Project/issues/14)
+- [ ] [#15 - Create an organization questionnaire](https://github.com/tomerach/EasyVol-SWE-Project/issues/15)
+- [ ] [#21 - Admin sign-in](https://github.com/tomerach/EasyVol-SWE-Project/issues/21)
+- [ ] [#22 - Volunteer register](https://github.com/tomerach/EasyVol-SWE-Project/issues/22)
+- [ ] [#27 - Student register](https://github.com/tomerach/EasyVol-SWE-Project/issues/27)
+- [ ] [#31 - Translate the whole Web App to Hebrew](https://github.com/tomerach/EasyVol-SWE-Project/issues/31)
+- [ ] [#32 - Save\delete logon session data](https://github.com/tomerach/EasyVol-SWE-Project/issues/32)
+- [ ] [#33 - Create the server side framework](https://github.com/tomerach/EasyVol-SWE-Project/issues/33)
 
 ### Retro prespective - goals and results:
 
@@ -35,10 +39,10 @@ Issues during Iteration 1 MVP:
 ![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/Docs/Project%20Docs/Huboard%20Pics/WorkingOnMVP-Huboard.PNG)<br/>
 
 Issues after Iteration 1 MVP:
-
+***TODO******TODO******TODO***
 
 ### Tests:
-
+***TODO***
 Tests will be held by team and client. Various browsers.
 
 ### Points Summary:
@@ -50,16 +54,18 @@ Tests will be held by team and client. Various browsers.
 * Volunteer register - 2 points
 * Student register - 2 points
 * Translate the whole Web App to Hebrew - 6 points
-
-**Total: 22 points**
+* Save\delete logon session data - 4 points
+* Create the server side framework - 6 points
+<br/>**Total: 32 points**
 
 
 ### MVP
 
-As you can see in the live application - the screen that is ready is the Admin dashboard that includes a list of all volunteers and organizations that are in the unit's DB. <br/>Also includes registration forms for a volunteer/student (different forms as requested) and organization registration form. the insertion to the DB is expected to be developed in the next iteration. 
+As you can see in the live application, the main page is ready and the Admin dashboard that includes a list of all volunteers and organizations (synthetic data for now - Will be pulled from client's DB). <br/>Also includes registration forms for a volunteer/student (different forms as requested) and organization registration form. the insertion to the DB is expected to be developed in the next iteration. 
 <br/>In addition, the whole WebApp has translated to Hebrew (as requested from the client). The translation included:
-Right to Left orientation, Positioning and Materialized inner changes.
-
+Right to Left orientation, Positioning and Materialized source code changes.<br/>
+We added basic server side framework to support client GET requests.<br/>
+We added a cookie in order to save the session data with specified timeout.
 
 ### Links
 
@@ -69,25 +75,25 @@ Right to Left orientation, Positioning and Materialized inner changes.
 
 ### Client connections:
 
-We have meetings and coordinate regularly via phone.<br/>
+We conduct weekly telephone meetings and monthly frontal meetings.<br/>
 You can see an updated "OneNote" file [here](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/Docs/Project%20Docs/Client%20Meeting.one) 
 
 ### Iteration Summary:
-
+***TODO***
 
 ### To improve:
 
-We just got know the way of work in git, and we still need to work better with the git merging process, we had little problems during the iteration which were solved locally by ourselves and by the help of Mr. [Google.com](https://www.google.co.com/) ;-)
-<br/> We would like to schedule more meetings with the client's team to avoid any misunderstanding.
+We had little problems during the iteration which were solved locally by ourselves and by the help of Mr. [Google.com](https://www.google.co.com/) ;-)
+<br/> We would like to schedule more ***frontal*** meetings with the client's team to avoid any misunderstanding and requirements changes.
 
 
 ### Finished until now:
 
-Until now we have finished 22 points out of the total of 78. The project is expected for be finish on time (4 Iterations), for now. No expectations of delay for now, all risks are being taking in an account.
+Until now we have finished 32 points out of the total of 88. The project is expected for be finish on time (4 Iterations), for now. No expectations of delay for now, all risks are being taking in an account.
 
 ### To sum it up:
 
-Team works very well together, has a whatsapp group, where all the members are always being connected and updated
+Team works very well together, has a Whatsapp group and Gitter, where all the members are always being connected and updated.
 
 
 ### Next iteration
