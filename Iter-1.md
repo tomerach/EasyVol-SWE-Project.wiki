@@ -32,6 +32,7 @@ Master SCRUM, Team
 
 Issues during Iteration 1 MVP: 
 
+![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/Docs/Project%20Docs/Huboard%20Pics/WorkingOnMVP-Huboard.PNG)<br/>
 
 Issues after Iteration 1 MVP:
 
@@ -72,6 +73,22 @@ We have meetings and coordinate regularly via phone.<br/>
 You can see an updated "OneNote" file [here](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/Docs/Project%20Docs/Client%20Meeting.one) 
 
 ### Iteration Summary:
+
+
+### To improve:
+
+We just got know the way of work in git, and we still need to work better with the git merging process, we had little problems during the iteration which were solved locally by ourselves and by the help of Mr. [Google.com](https://www.google.co.com/) ;-)
+<br/> We would like to schedule more meetings with the client's team to avoid any misunderstanding.
+
+
+### Finished until now:
+
+Until now we have finished 22 points out of the total of 78. The project is expected for be finish on time (4 Iterations), for now. No expectations of delay for now, all risks are being taking in an account.
+
+### To sum it up:
+
+Team works very well together, has a whatsapp group, where all the members are always being connected and updated
+
 
 ### Next iteration
 * [Iteration 2](https://github.com/tomerach/EasyVol-SWE-Project/wiki/Iter-2)
