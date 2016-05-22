@@ -36,7 +36,7 @@ Master SCRUM, Team
 
 Issues during Iteration 1 MVP: 
 
-![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/Docs/Project%20Docs/Huboard%20Pics/WorkingOnMVP-Huboard.PNG)<br/>
+![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/public/Docs/Project%20Docs/Huboard%20Pics/WorkingOnMVP-Huboard.PNG)<br/>
 
 Issues after Iteration 1 MVP:
 ***TODO******TODO******TODO***
@@ -76,7 +76,7 @@ We added a cookie in order to save the session data with specified timeout.
 ### Client connections:
 
 We conduct weekly telephone meetings and monthly frontal meetings.<br/>
-You can see an updated "OneNote" file [here](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/Docs/Project%20Docs/Client%20Meeting.one) 
+You can see an updated "OneNote" file [here](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/public/public/Docs/Project%20Docs/Client%20Meeting.one) 
 
 ### Iteration Summary:
 ***TODO***
