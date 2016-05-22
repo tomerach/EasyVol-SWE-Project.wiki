@@ -26,23 +26,23 @@ The volunteers coordinator will be able to sign in to the service dashboard with
 ## UML Diagrams
 
 ### Deployment Diagrams
-![Loading....](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/Docs/Diagrams/DeploymentDiagram.png)
+![Loading....](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/public/Docs/Diagrams/DeploymentDiagram.png)
 ### CRC Cards & Class Diagrams
 * **<u>CRC Cards</U>**
-![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/Docs/Diagrams/CRC%20Diagram.PNG)
+![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/public/Docs/Diagrams/CRC%20Diagram.PNG)
 * **<u>Class Diagram</U>**
-![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/Docs/Diagrams/ClassDiagram.png)
+![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/public/Docs/Diagrams/ClassDiagram.png)
 
 ### Behaviour : Sequence Diagrams
 * **<u>Start Volunteering</U>**
-![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/Docs/Diagrams/Start%20Volunteering%20seq.png)
+![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/public/Docs/Diagrams/Start%20Volunteering%20seq.png)
 
 * **<u>Add Organization</U>**
-![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/Docs/Diagrams/Add%20Organiation%20Seq.png)
+![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/public/Docs/Diagrams/Add%20Organiation%20Seq.png)
 
 ### Persistence
 * **<u>ERD Diagram</U>**
-![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/Docs/Diagrams/ERD.png)
+![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/public/Docs/Diagrams/ERD.png)
 
 ### Non-functional Requirements
 * Simple GUI.
