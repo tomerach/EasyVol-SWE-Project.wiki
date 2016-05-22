@@ -39,11 +39,17 @@ Issues during Iteration 1 MVP:
 ![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/public/Docs/Project%20Docs/Huboard%20Pics/WorkingOnMVP-Huboard.PNG)<br/>
 
 Issues after Iteration 1 MVP:
-***TODO******TODO******TODO***
+
+![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/public/Docs/Project%20Docs/Huboard%20Pics/WorkingOnMVP-Huboard-AFTER.PNG)<br/>
 
 ### Tests:
-***TODO***
-Tests will be held by team and client. Various browsers.
+
+At this point, all the features has been tested manually via GUI:<br/>
+1. Log into admin dashboard - ***Success*** <br/>
+2. Volunteer registration implementation tested by registering new volunteers and listed them after in admin's dashboard  - ***Success***<br/>
+3. Hebrew translation, Tested the whole alignment - ***Success***<br/>
+4. Login session saving: Tested by signing in, closing the browser and browse the web app again - ***Success***<br/>
+5. Server side framework has tested by loading the web app via GET\POST HTTP/V1.1 requests - ***Success***<br/>
 
 ### Points Summary:
 
@@ -78,20 +84,21 @@ We added a cookie in order to save the session data with specified timeout.
 We conduct weekly telephone meetings and monthly frontal meetings.<br/>
 You can see an updated "OneNote" file [here](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/public/public/Docs/Project%20Docs/Client%20Meeting.one) 
 
-### Iteration Summary:
-***TODO***
-
 ### To improve:
 
 We had little problems during the iteration which were solved locally by ourselves and by the help of Mr. [Google.com](https://www.google.co.com/) ;-)
-<br/> We would like to schedule more ***frontal*** meetings with the client's team to avoid any misunderstanding and requirements changes.
+<br/> We would like to schedule more ***frontal*** meetings with the client's team to avoid any misunderstanding and requirements changes.<br/>
 
+### Unexpected problems:
+
+We had a problem with our client's IT department. <br/>
+After a team meeting we have decided to implement our own free DB (MLAB server via MongoDB) and we have updated the client about the situation.
 
 ### Finished until now:
 
 Until now we have finished 32 points out of the total of 88. The project is expected for be finish on time (4 Iterations), for now. No expectations of delay for now, all risks are being taking in an account.
 
-### To sum it up:
+### Iteration Conclusion:
 
 Team works very well together, has a Whatsapp group and Gitter, where all the members are always being connected and updated.
 
