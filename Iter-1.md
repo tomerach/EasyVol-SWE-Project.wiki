@@ -70,7 +70,7 @@ At this point, all the features has been tested manually via GUI:<br/>
 As you can see in the live application, the main page is ready and the Admin dashboard that includes a list of all volunteers and organizations (synthetic data for now - Will be pulled from client's DB). <br/>Also includes registration forms for a volunteer/student (different forms as requested) and organization registration form. the insertion to the DB is expected to be developed in the next iteration. 
 <br/>In addition, the whole WebApp has translated to Hebrew (as requested from the client). The translation included:
 Right to Left orientation, Positioning and Materialized source code changes.<br/>
-We added basic server side framework to support client GET requests.<br/>
+We added basic server side framework to support client GET/POST requests.<br/>
 We added a cookie in order to save the session data with specified timeout.
 
 ### Links
