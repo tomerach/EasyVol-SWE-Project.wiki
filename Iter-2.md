@@ -29,19 +29,6 @@ points rate a re between 1-10
 
 Master SCRUM, Team
 
-### Tests:
-At this point, all the features has been tested manually via GUI:
-* Delete Organization/Volunteer - **Success**
-* Clear multiple selection - **Success**
-* Edit volunteer information - **Failure** - 3 BUGS related: <br/>
- [Issue #37](https://github.com/tomerach/EasyVol-SWE-Project/issues/37) - **Fixed** on the end of the iteration <br/>
- [Issue #38](https://github.com/tomerach/EasyVol-SWE-Project/issues/38) - **Postponed** to the next iteration <br/>
- [Issue #40](https://github.com/tomerach/EasyVol-SWE-Project/issues/40) - **Postponed** to the next iteration
-* Load Organization dashboard - **Success**
-* Add Organization - **Success**
-* Logout from Organization dashboard - **Failure** - 1 BUG related: <br/>
- [Issue #35](https://github.com/tomerach/EasyVol-SWE-Project/issues/35) - **Fixed** on the end of the iteration
-
 ##Iteration Result:
 ### [Link to Deployment](easyvol.azurewebsites.net)
 
@@ -82,6 +69,19 @@ View iteration result.
 * Testing the iteration result and open issues on bugs.
 * Fixed the bugs that we found.
 * Re-write the iteration result wiki.
+
+### Tests:
+At this point, all the features has been tested manually via GUI:
+* Delete Organization/Volunteer - **Success**
+* Clear multiple selection - **Success**
+* Edit volunteer information - **Failure** - 3 BUGS related: <br/>
+ [Issue #37](https://github.com/tomerach/EasyVol-SWE-Project/issues/37) - **Fixed** on the end of the iteration <br/>
+ [Issue #38](https://github.com/tomerach/EasyVol-SWE-Project/issues/38) - **Postponed** to the next iteration <br/>
+ [Issue #40](https://github.com/tomerach/EasyVol-SWE-Project/issues/40) - **Postponed** to the next iteration
+* Load Organization dashboard - **Success**
+* Add Organization - **Success**
+* Logout from Organization dashboard - **Failure** - 1 BUG related: <br/>
+ [Issue #35](https://github.com/tomerach/EasyVol-SWE-Project/issues/35) - **Fixed** on the end of the iteration
 
 ## Client Feedback:
 On the end of this iteration we conducted a phone meeting with the client.<br/>
