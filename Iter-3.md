@@ -20,7 +20,7 @@ points rate a re between 1-10
 - [ ] [#11 - Organization Dashboard - Implement "Started volunteering"](https://github.com/tomerach/EasyVol-SWE-Project/issues/11) - 3 Points.
 - [ ] [#47 - Client Review - Add direct mail to admin's dashboard](https://github.com/tomerach/EasyVol-SWE-Project/issues/45) - 5 points.
 - [ ] [#45 - Update Organization Registration Forum](https://github.com/tomerach/EasyVol-SWE-Project/issues/25) - bug fix.
-- [ ] [#44 - Organization Dashboard - Implement "Student finished 40 hours of volunteering"](https://github.com/tomerach/EasyVol-SWE-Project/issues/44) - 3 Points.
+- [ ] [#44 - Organization Dashboard - Implement "Finished 40 hours of volunteering"](https://github.com/tomerach/EasyVol-SWE-Project/issues/44)- 3 Points.
 - [ ] [#41 - Admin Dashboard - Change volunteer avatar](https://github.com/tomerach/EasyVol-SWE-Project/issues/41) - 4 Points.
 - [ ] [#38 - *TESTING* Update the Add/Edit form when exiting the form](https://github.com/tomerach/EasyVol-SWE-Project/issues/38) - bug fix.
 - [ ] [#30 - Organization Sign in](https://github.com/tomerach/EasyVol-SWE-Project/issues/30) - 2 points.
