@@ -12,24 +12,22 @@
 
 ## Planned Points:
 
-points rate a re between 1-10
+points rate are between 1-10
 
-- [ ] [#18 - Organization dashboard - Implement "DB connection"](https://github.com/tomerach/EasyVol-SWE-Project/issues/18) -  6 Points.
-- [ ] [#17 - Organization dashboard - Implement "volunteers list"](https://github.com/tomerach/EasyVol-SWE-Project/issues/17) - 4 Points.
-- [ ] [#12 - Admin Dashboard - Implement "Mailing functionality"](https://github.com/tomerach/EasyVol-SWE-Project/issues/12) - 4 Points.
-- [ ] [#11 - Organization Dashboard - Implement "Started volunteering"](https://github.com/tomerach/EasyVol-SWE-Project/issues/11) - 3 Points.
-- [ ] [#47 - Client Review - Add direct mail to admin's dashboard](https://github.com/tomerach/EasyVol-SWE-Project/issues/45) - 5 points.
-- [ ] [#45 - Update Organization Registration Forum](https://github.com/tomerach/EasyVol-SWE-Project/issues/25) - bug fix.
-- [ ] [#44 - Organization Dashboard - Implement "Finished 40 hours of volunteering"](https://github.com/tomerach/EasyVol-SWE-Project/issues/44)- 3 Points.
-- [ ] [#41 - Admin Dashboard - Change volunteer avatar](https://github.com/tomerach/EasyVol-SWE-Project/issues/41) - 4 Points.
-- [ ] [#38 - *TESTING* Update the Add/Edit form when exiting the form](https://github.com/tomerach/EasyVol-SWE-Project/issues/38) - bug fix.
-- [ ] [#30 - Organization Sign in](https://github.com/tomerach/EasyVol-SWE-Project/issues/30) - 2 points.
-- [ ] [#26 - Edit organization information](https://github.com/tomerach/EasyVol-SWE-Project/issues/26) - 3 points.
-- [ ] [#40 - *TESTING* Multi-Choosers doesn't update properly on update volunteer](https://github.com/tomerach/EasyVol-SWE-Project/issues/40) - 2 points.
-- [ ] [#28 - Making the connection between the organization and the volunteer](https://github.com/tomerach/EasyVol-SWE-Project/issues/28) - 4 points.
 - [ ] [#10 - Admin Dashboard - Implement "Find Match"](https://github.com/tomerach/EasyVol-SWE-Project/issues/10) - 10 points.
+- [ ] [#11 - Organization Dashboard - Implement "Started volunteering"](https://github.com/tomerach/EasyVol-SWE-Project/issues/11) - 4 Points.
+- [ ] [#12 - Admin Dashboard - Implement "Mailing functionality"](https://github.com/tomerach/EasyVol-SWE-Project/issues/12) - 4 Points.
+- [ ] [#17 - Organization dashboard - Implement "volunteers list"](https://github.com/tomerach/EasyVol-SWE-Project/issues/17) - 4 Points.
+- [ ] [#18 - Organization dashboard - Implement "DB connection"](https://github.com/tomerach/EasyVol-SWE-Project/issues/18) -  6 Points.
+- [ ] [#26 - Edit organization information](https://github.com/tomerach/EasyVol-SWE-Project/issues/26) - 3 points.
+- [ ] [#30 - Organization Sign in](https://github.com/tomerach/EasyVol-SWE-Project/issues/30) - 2 points.
+- [ ] [#38 - *TESTING* Update the Add/Edit form when exiting the form](https://github.com/tomerach/EasyVol-SWE-Project/issues/38) - bug fix.
+- [ ] [#41 - Admin Dashboard - Change volunteer avatar](https://github.com/tomerach/EasyVol-SWE-Project/issues/41) - 4 Points.
+- [ ] [#45 - Update Organization Registration Forum](https://github.com/tomerach/EasyVol-SWE-Project/issues/25) - bug fix.
+- [ ] [#47 - Client Review - Add direct mail to admin's dashboard](https://github.com/tomerach/EasyVol-SWE-Project/issues/45) - 5 points.
+- [ ] [#48 - Organization Dashboard - Create a volunteer's feedback form](https://github.com/tomerach/EasyVol-SWE-Project/issues/48)- 3 Points.
 
-**Total Points: 50**
+**Total Points: 45**
 
 
 ### Roles:
@@ -39,30 +37,36 @@ Master SCRUM, Team
 ##Iteration Result:
 ### [Link to Deployment](easyvol.azurewebsites.net)
 
-### Registration Form
-![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/public/Docs/Project%20Docs/Iteration2Pics/registration%20update.PNG)
+## WebApp Overview
+* Admin View <br/>
 
-![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/public/Docs/Project%20Docs/Iteration2Pics/RegistrationForm.PNG)
+![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/public/Docs/Project%20Docs/Iteration3Pics/AdminView.PNG)
 
-### Additions to add/edit organization form
-![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/public/Docs/Project%20Docs/Iteration2Pics/AdminDashVol.PNG)
+* Organization View <br/>
 
-![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/public/Docs/Project%20Docs/Iteration2Pics/AdminDashOrg.PNG)
+![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/public/Docs/Project%20Docs/Iteration3Pics/OrganizationView.PNG)
 
-### "Matching algorithm"
-![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/public/Docs/Project%20Docs/Iteration2Pics/OrgDash.PNG)
+* The Matching Algorithm <br/>
+
+![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/public/Docs/Project%20Docs/Iteration3Pics/FindMatch.PNG)
+
+* Multiple mailing functionality (Available from Admin/Organization dashboards) <br/>
+
+![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/public/Docs/Project%20Docs/Iteration3Pics/MultipleMailFunction.PNG)
+
+* Volunteer's form written by the organization <br/>
+
+![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/public/Docs/Project%20Docs/Iteration3Pics/FeedbackForm.PNG)
 
 ## Issue Management:
 * [Issue Board](https://huboard.com/tomerach/EasyVol-SWE-Project/#/)
 * [Iteration 3 Issues](https://github.com/tomerach/EasyVol-SWE-Project/issues)
 
 ### Issues during Iteration 3: 
-
 ![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/public/Docs/Project%20Docs/Huboard%20Pics/Iter2After.PNG)<br/>
 
 ### Issues after Iteration 3:
-
-![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/public/Docs/Project%20Docs/Huboard%20Pics/Iter2After.PNG)<br/>
+![Loading...]()<br/>
 
 ## Team Meetings
 Start-Iteration Meeting
