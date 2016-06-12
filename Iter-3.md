@@ -44,12 +44,12 @@ Master SCRUM, Team
 
 ![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/public/Docs/Project%20Docs/Iteration2Pics/RegistrationForm.PNG)
 
-### Admin Dashboard
+### Additions to add/edit organization form
 ![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/public/Docs/Project%20Docs/Iteration2Pics/AdminDashVol.PNG)
 
 ![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/public/Docs/Project%20Docs/Iteration2Pics/AdminDashOrg.PNG)
 
-### Organization Dashboard
+### "Matching algorithm"
 ![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/public/Docs/Project%20Docs/Iteration2Pics/OrgDash.PNG)
 
 ## Issue Management:
