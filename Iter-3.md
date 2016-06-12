@@ -6,8 +6,9 @@
 |-----------------------------------|-------------------------------|
 |Fix bugs | Fix the bugs that postponed from iteration 2|
 | Organization Dashboard functionality | Implement the Organization Dashboard's relevant functionality |
-|Organization sign-in| Implement organization sign-in --> Authentication via the DB |
+|Organization sign-in| Implement organization sign-in --> Authentication via the DB with volunteers filter |
 |Implement Matching Algorithm|Implement Matching Algorithm |
+|Mailing functionality|Implement Mailing system from all dashboards |
 |Testing| Test the functionality and fix all the related errors |
 
 ## Planned Points:
@@ -25,9 +26,8 @@ points rate are between 1-10
 - [ ] [#41 - Admin Dashboard - Change volunteer avatar](https://github.com/tomerach/EasyVol-SWE-Project/issues/41) - 4 Points.
 - [ ] [#45 - Update Organization Registration Forum](https://github.com/tomerach/EasyVol-SWE-Project/issues/25) - bug fix.
 - [ ] [#47 - Client Review - Add direct mail to admin's dashboard](https://github.com/tomerach/EasyVol-SWE-Project/issues/45) - 5 points.
-- [ ] [#48 - Organization Dashboard - Create a volunteer's feedback form](https://github.com/tomerach/EasyVol-SWE-Project/issues/48)- 3 Points.
 
-**Total Points: 45**
+**Total Points: 42**
 
 
 ### Roles:
@@ -66,7 +66,7 @@ Master SCRUM, Team
 ![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/public/Docs/Project%20Docs/Huboard%20Pics/Iter2After.PNG)<br/>
 
 ### Issues after Iteration 3:
-![Loading...]()<br/>
+![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/public/Docs/Project%20Docs/Huboard%20Pics/Iter3After.PNG)<br/>
 
 ## Team Meetings
 Start-Iteration Meeting
@@ -82,13 +82,13 @@ View iteration result.
 * Re-write the iteration result wiki.
 
 ### Tests:
-At this point, all the features has been tested manually via GUI:
-* Delete Organization/Volunteer - **Success**
-* Implement button "Choose all"   - **Success**
-* Fixing Edit volunteer information - **Success**
-* Connecting organization dashboard with DB - **Success**
-* Fixing Organization form- **Success**
-* Fixing Logout from Organization dashboard - **Success** 
+All the features has been tested manually via GUI (All is GUI functionality):
+* BUGS from previous iteration - **Success**
+* Signin as organization with given username and password - **Success**
+* Signaling "Started volunteering" & "Completed 40 houres" - **Success**
+* send an e-mail from Admin\Organization dashboard - **Success**
+* Find match to volunteer - **Success**
+* Assign volunteer to an organization - **Success** 
 
  
 
@@ -98,13 +98,12 @@ The client is very satisfied from the result until now and the out-coming tasks.
 
 ### Finished until now:
 
-Until now we have finished 108 points out of the total of 129. The project is expected for be finish on time (4 Iterations),  No expectations of delay for now, all risks are being taking in an account.
+Until now we have finished 108 points out of the total of 126. The project is expected for be finish on time (4 Iterations),  No expectations of delay for now, all risks are being taking in an account.
 
 ### Iteration Conclusion:
 
 * The matching algorithm is working great.
 * The planning of the iteration was quite good and had implemented well. 
-* We need to invest more time for Q.A and we need to make a meeting for last ideas for iteration 4.
 
 ### Next iteration
 * [Iteration 4](https://github.com/tomerach/EasyVol-SWE-Project/wiki/Iter-4)
