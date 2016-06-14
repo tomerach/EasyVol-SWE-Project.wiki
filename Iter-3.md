@@ -85,7 +85,7 @@ View iteration result.
 All the features has been tested manually via GUI (All is GUI functionality):
 * BUGS from previous iteration - **Success**
 * Signin as organization with given username and password - **Success**
-* Signaling "Started volunteering" & "Completed 40 houres" - **Success**
+* Signaling "Started volunteering" - **Success**
 * send an e-mail from Admin\Organization dashboard - **Success**
 * Find match to volunteer - **Success**
 * Assign volunteer to an organization - **Success** 
