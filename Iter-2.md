@@ -30,7 +30,7 @@ points rate a re between 1-10
 Master SCRUM, Team
 
 ##Iteration Result:
-### [Link to Deployment](easyvol.azurewebsites.net)
+### [Link to Deployment](http://easyvol.azurewebsites.net/)
 
 ### Registration Form
 ![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/public/Docs/Project%20Docs/Iteration2Pics/registration%20update.PNG)
