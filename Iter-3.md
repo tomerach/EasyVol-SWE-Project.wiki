@@ -35,7 +35,7 @@ points rate are between 1-10
 Master SCRUM, Team
 
 ##Iteration Result:
-### [Link to Deployment](easyvol.azurewebsites.net)
+### [Link to Deployment](http://easyvol.azurewebsites.net/)
 
 ## WebApp Overview
 * Admin View <br/>
