@@ -126,15 +126,15 @@ The client is very satisfied from the result until now and the out-coming tasks.
 
 Until now we have finished 153 points out of the total of 153. The project is finished on time (4 Iterations).
 
-### Iteration Conclusion:
+### Iteration Conclusions:
 
-* We have added information security features in the sign in stage.
-
-* We finished all of the tasks that we planned for the iteration.
-
+* All of the tasks that planned for this iteration has completed.
+* Team meeting and client meeting was very useful and effective.
 * The planning of the iteration was quite good and had implemented well. 
 
-### Project conclusion  
+
+
+# [Project conclusion]
 * The team worked together great with good chemistry which made the working environment very easy to work.
 
 * The project was very interesting to work on and for a good cause which made the team work harder.
