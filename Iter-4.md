@@ -7,7 +7,6 @@
 |Fix bugs | Fix the bugs that postponed from iteration 3|
 | Extra features | Implement 'select all' functionality  |
 || Implement 'Student finished 40 hours of volunteering' functionality |
-||  Implement 'Print' functionality |
 |Feedback form| Implement DB connection to the feedback form |
 || View all the volunteer's feedback at the admin page |
 | Dynamic edit option | Add an option in the Admin dashboard to dynamically edit the information shown at the home page |
@@ -18,7 +17,7 @@
 
 points rate are between 1-10
 
-- [ ] [#9 - Admin Dashboard - Implement "Print" function](https://github.com/tomerach/EasyVol-SWE-Project/issues/9) - 3 points.
+
 - [ ] [#13 - Admin Dashboard - Add dynamic edit option](https://github.com/tomerach/EasyVol-SWE-Project/issues/13) - 4 points.
 - [ ] [#40 - *TESTING* Multi-Choosers doesn't update properly on update volunteer](https://github.com/tomerach/EasyVol-SWE-Project/issues/40) - 2 points.
 - [ ] [#44 - Organization Dashboard - Implement "Finished 40 hours of volunteering"](https://github.com/tomerach/EasyVol-SWE-Project/issues/44)- 4 Points.
@@ -61,8 +60,6 @@ Master SCRUM, Team
 
 ### Issues after Iteration 4: need to finish than picture easy
 
-### Printing button:
-
 ### "Completed 40 hours" option:
 
 ### "Select all" button:
@@ -87,7 +84,7 @@ View iteration result.
 ### Tests:
 All the features has been tested manually via GUI (All is GUI functionality):
 * BUGS from previous iteration - **Success**
-* Testing print function - **Success**
+
 *  Implement "Finished 40 hours of volunteering" - **Success**
 * Add "Select all" button to admin's dashboard  - **Success**
 * Implement DB connection to the feedback form - **Success**
