@@ -79,7 +79,7 @@ Master SCRUM, Team
 ![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/public/Docs/Project%20Docs/Huboard%20Pics/Iter3After.PNG)<br/>
 
 ### Issues after Iteration 4: 
-
+![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/public/Docs/Project%20Docs/Huboard%20Pics/Iter4After.PNG)
 
 ## Team Meetings
 Start-Iteration Meeting
