@@ -13,8 +13,6 @@ The code is administrated on [Github](https://github.com), and developed with th
 
 <i>CSS3</i>
 
-<i>PHP</i>
-
 ### License
 
 The code is an open-sourced code, under the copyright of "[Azrieli - Jerusalem Collage of Engineering](http://english.jce.ac.il/)".
@@ -22,6 +20,9 @@ The code is an open-sourced code, under the copyright of "[Azrieli - Jerusalem C
 ### Directory structure and files in the project
 
 ### Compilation & Running
+* Compilation not needed.
+* To run this Web application you will need a server that supports [**nodeJS**](https://nodejs.org/en/) features.
+* To run the Web Application locally, run in the command line `node server` to run the server.js file. The server configured to use port 3000 when used locally. After running this command, please go to your browser and type `localhost:3000`.
 
 ### Checking
 
