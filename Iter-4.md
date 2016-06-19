@@ -25,12 +25,14 @@ points rate are between 1-10
 - [ ] [#49 - Organization Dashboard - Implement DB connection to the feedback form](https://github.com/tomerach/EasyVol-SWE-Project/issues/49) - 3 Points.
 - [ ] [#50 - Admin Dashboard - View all the volunteer's feedback](https://github.com/tomerach/EasyVol-SWE-Project/issues/50) - 5 Points.
 - [ ] [#51 - **TESTING** - Re-arrange the matching tags ](https://github.com/tomerach/EasyVol-SWE-Project/issues/51) - 4 Points.
-- [ ] [##54 - **TESTING** - GUI testing ](https://github.com/tomerach/EasyVol-SWE-Project/issues/#54) - 4 Points.
+- [ ] [#53  - Home Page - Link to all organizations ](https://github.com/tomerach/EasyVol-SWE-Project/issues/#53 ) - 4 Points.
+- [ ] [#54 - **TESTING** - GUI testing ](https://github.com/tomerach/EasyVol-SWE-Project/issues/#54) - 4 Points.
 
 
 
 
-**Total Points: 28**
+
+**Total Points: 32**
 
 ### Roles:
 
@@ -104,7 +106,7 @@ The client is very satisfied from the result until now and the out-coming tasks.
 
 ### Finished until now:
 
-Until now we have finished 149 points out of the total of 149. The project is finished on time (4 Iterations).
+Until now we have finished 153 points out of the total of 153. The project is finished on time (4 Iterations).
 
 ### Iteration Conclusion:
 
