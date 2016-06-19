@@ -5,13 +5,17 @@ The main purpose of this project is to improve and efficient the whole process b
 
 ## What has Developed in this project
 
-* Web Application that developed by the majority of the MEAN STACK principles and platforms. The App contains all the volunteers and organizations that looking for the "Department of Social Services" aiding. The App managed to match volunteer to an organization
-* **TODO**: CONTINUE HERE, I'M MOVING FORWARD
+* Web Application that developed by the majority of the MEAN STACK principles and platforms. 
+* We developed an efficient managing application for the "Department of Social Services". The Application will be used as a platform to store all the information about the volunteers and the organizations, manage the information and manipulate it.<br/>
+* An application that will make the "Department of Social Services" work much easier and will efficient the entire managing process.
+* Promotional web-site that will raise the awareness among the general public that wishing to volunteer. The web-site contain all the relevant data about the "Department of Social Services" and it's collaborations.
+* The application providing a simple and user-friendly GUI (Graphical User Interface) for volunteer registration, contact the volunteering coordinator, manage and manipulate the data and much more.
 
 While working on the project, we have conducted a continuous communications with the client via frontal and phone meetings.<br/>
 We received a lot of positive feedbacks and a few negative feedbacks about the developing process and about some points of view about the future development. The negative feedbacks has improved and every step on the process has approved by the client in order to get the best result and to satisfy both sides.<br/>
 To summarize the experience, the team members has taught a lot during the process about the technological side, as well as the social and administrative side combined.
 
+**TODO -** Add used technologies 
 ## Project Conclusions
 
 * The team worked together great with good chemistry which made the working environment very easy to work.
