@@ -13,3 +13,4 @@
 * Manuals
   * [User Manual](https://github.com/tomerach/EasyVol-SWE-Project/wiki/user-manual)
   * [Developer Manual](https://github.com/tomerach/EasyVol-SWE-Project/wiki/Developer-Manual)
+* [Project Summary](https://github.com/tomerach/EasyVol-SWE-Project/wiki/Project-Summary)
