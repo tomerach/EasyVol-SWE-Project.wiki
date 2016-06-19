@@ -15,6 +15,27 @@ The code is managed on [Github](https://github.com), and developed with the foll
    * Using [Materialize Css](http://materializecss.com/) framework.
 * MongoDB
 
+
+### License
+
+The code is an open-sourced code, under the copyright of "[Azrieli - Jerusalem Collage of Engineering](http://english.jce.ac.il/)".
+
+### Compilation & Running
+* Compilation is not needed.
+* To run this Web application you will need a server that supports [**nodeJS**](https://nodejs.org/en/) framework.
+* To run the Web Application locally, run in the command line (from project's root folder) `node server` to run the server.js file. The server configured to use port 3000 when used locally. After running this command, please go to your browser and type `localhost:3000`.
+
+### Checking
+
+To check yourself just use the instructions to run the server locally (**Compilation & Running** section) and check your changes.
+1. Clone the source code using `git clone https://github.com/tomerach/EasyVol-SWE-Project.git`
+2. Add your changes and check them locally.
+
+### Bugs
+
+For any bugs with the existing code, please don't hesitate and contact our [team](https://github.com/tomerach/EasyVol-SWE-Project/wiki/Team) members or send us an email at easyvol.mevaseret@gmail.com
+
+
 ## Directory structure and files in the project
 
 The project is divided into several folders. <br/>
@@ -183,18 +204,3 @@ Folders are marked with [+---] <br/>
              error.ejs
              index.ejs
              index.ejs.orig
-
-### License
-
-The code is an open-sourced code, under the copyright of "[Azrieli - Jerusalem Collage of Engineering](http://english.jce.ac.il/)".
-
-### Compilation & Running
-* Compilation is not needed.
-* To run this Web application you will need a server that supports [**nodeJS**](https://nodejs.org/en/) framework.
-* To run the Web Application locally, run in the command line (from project's root folder) `node server` to run the server.js file. The server configured to use port 3000 when used locally. After running this command, please go to your browser and type `localhost:3000`.
-
-### Checking
-
-### Bugs
-
-For any bugs with the existing code, please don't hesitate and contact our [team](https://github.com/tomerach/EasyVol-SWE-Project/wiki/Team) members or send us an email at easyvol.mevaseret@gmail.com
