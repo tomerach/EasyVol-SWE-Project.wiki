@@ -104,7 +104,9 @@ All the features has been tested manually via GUI (All is GUI functionality):
 
 ### Code Review:
 * amitayben:[Commit comment](https://github.com/tomerach/EasyVol-SWE-Project/commit/f09a8cdd641631f83efca0f2e2cd278f5ce02497#commitcomment-17926008)
+* aryeko: [Commit comment](https://github.com/tomerach/EasyVol-SWE-Project/commit/be74b4ed1d77f0c15c3484a11444da30bfb82350#commitcomment-17926174)
 * tomerach: [Commit comment](https://github.com/tomerach/EasyVol-SWE-Project/commit/493a68ccbf551bbf3142241d2901f474ca140814)
+* itaysaidoff [Commit comment](https://github.com/tomerach/EasyVol-SWE-Project/commit/fa44dedd89d6f0f30749ae7b87accbeb4714cf72)
 
 ## Client Feedback:
 On the end of this iteration we conducted a phone meeting with the client.<br/>
