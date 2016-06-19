@@ -98,9 +98,19 @@ View iteration result.
 All the features has been tested manually via GUI (All is GUI functionality):
 
 * BUGS from previous iteration - **Success**
-*  Implement "Finished 40 hours of volunteering" - **Success**
-* Add "Select all" button to admin's dashboard  - **Success**
-* Implement DB connection to the feedback form - **Success**
+* Login as Admin\Organization + _Secured_ Authentication - **Success**
+* Add Volunteer\Organization - **Success**
+* Mail to Volunteer\Volunteers from the dedicated dashboards - **Success**
+* Mail to coordinator from all dashboards - **Success**
+* Find match algorithm: <br/>
+ `Added new volunteer with a specific preferences` - **Success** <br/>
+ `executed find math feature on the VUT (Volunteer under test)` - **Success** <br/>
+ `All the attributed were valid, the organization ordering is right` - **Success** <br/>
+* Assign volunteer to organization - **Success**
+* Edit volunteer\organization - **Success**
+* Delete volunteer\organization - **Success**
+* Set feedback to volunteer from organization dashboard - check if feedback is available from admin's dashboard. - **Success**
+* Set "Started volunteering" and "Finished 40 hours" from organization dashboard. - **Success**
 
 ### Code Review:
 * amitayben:[Commit comment](https://github.com/tomerach/EasyVol-SWE-Project/commit/f09a8cdd641631f83efca0f2e2cd278f5ce02497#commitcomment-17926008)
