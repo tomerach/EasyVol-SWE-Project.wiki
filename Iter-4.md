@@ -100,7 +100,7 @@ The client is very satisfied from the result until now and the out-coming tasks.
 
 ### Finished until now:
 
-Until now we have finished 148 points out of the total of 148. The project is finished on time (4 Iterations).
+Until now we have finished 145 points out of the total of 145. The project is finished on time (4 Iterations).
 
 ### Iteration Conclusion:
 
