@@ -6,9 +6,14 @@ The main purpose of this project is to improve and efficient the whole process b
 ## What has Developed in this project
 
 * Web Application that developed by the majority of the MEAN STACK principles and platforms. The App contains all the volunteers and organizations that looking for the "Department of Social Services" aiding. The App managed to match volunteer to an organization
+* **TODO**: CONTINUE HERE, I'M MOVING FORWARD
 
+While working on the project, we have conducted a continuous communications with the client via frontal and phone meetings.<br/>
+We received a lot of positive feedbacks and a few negative feedbacks about the developing process and about some points of view about the future development. The negative feedbacks has improved and every step on the process has approved by the client in order to get the best result and to satisfy both sides.<br/>
+To summarize the experience, the team members has taught a lot during the process about the technological side, as well as the social and administrative side combined.
 
 ## Project Conclusions
+
 * The team worked together great with good chemistry which made the working environment very easy to work.
 
 * The project was very interesting to work on and for a good cause which made the team work harder.
