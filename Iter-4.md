@@ -45,26 +45,21 @@ Master SCRUM, Team
 
 ![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/public/Docs/Project%20Docs/Iteration3Pics/OrganizationView.PNG)
 
-* The Matching Algorithm <br/>
 
-![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/public/Docs/Project%20Docs/Iteration3Pics/FindMatch.PNG)
 
 * Multiple mailing functionality (Available from Admin/Organization dashboards) <br/>
 
 ![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/public/Docs/Project%20Docs/Iteration3Pics/MultipleMailFunction.PNG)
 
-* Volunteer's form written by the organization <br/>
-
-![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/public/Docs/Project%20Docs/Iteration3Pics/FeedbackForm.PNG)
 
 ## Issue Management:
 * [Issue Board](https://huboard.com/tomerach/EasyVol-SWE-Project/#/)
-* [Iteration 3 Issues](https://github.com/tomerach/EasyVol-SWE-Project/issues)
+* [Iteration 4 Issues](https://github.com/tomerach/EasyVol-SWE-Project/issues)
 
-### Issues during Iteration 3: 
-![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/public/Docs/Project%20Docs/Huboard%20Pics/Iter2After.PNG)<br/>
+### Issues during Iteration 4: 
+![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/public/Docs/Project%20Docs/Huboard%20Pics/Iter3After.PNG)<br/>
 
-### Issues after Iteration 3:
+### Issues after Iteration 4:
 ![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/public/Docs/Project%20Docs/Huboard%20Pics/Iter3After.PNG)<br/>
 
 ## Team Meetings
@@ -90,10 +85,7 @@ All the features has been tested manually via GUI (All is GUI functionality):
 
 
 ### Code Review:
-* tomerach: [Commit comment](https://github.com/tomerach/EasyVol-SWE-Project/commit/ff1848dc0aaa9dd38f26e1ab5af5930843c405a3)
-* aryeko: [Commit comment](https://github.com/tomerach/EasyVol-SWE-Project/commit/7e6c9fa99fec11e652197037656bc63169e5ad04)
-* aryeko: [Commit comment](https://github.com/tomerach/EasyVol-SWE-Project/commit/904b499824bdd7fd0262ac944a9da2f8c876b53d)
-* amitayben:[Commit comment](https://github.com/tomerach/EasyVol-SWE-Project/commit/bfd90258909d12df5c7f0023c953c773cf9301ec)
+TODOO!!!!
  
 
 ## Client Feedback:
@@ -106,7 +98,9 @@ Until now we have finished 148 points out of the total of 148. The project is fi
 
 ### Iteration Conclusion:
 
-* The matching algorithm is working great.
+* Print functionality is working.
+*'Student finished 40 hours of volunteering' functionality is working.
+
 * The planning of the iteration was quite good and had implemented well. 
 
 ### Project conclusion  
