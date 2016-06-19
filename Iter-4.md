@@ -18,14 +18,17 @@
 points rate are between 1-10
 
 
-- [ ] [#13 - Admin Dashboard - Add dynamic edit option](https://github.com/tomerach/EasyVol-SWE-Project/issues/13) - 4 points.
+- [ ] [#13 - Edit homepage content ](https://github.com/tomerach/EasyVol-SWE-Project/issues/13) - 4 points.
 - [ ] [#40 - *TESTING* Multi-Choosers doesn't update properly on update volunteer](https://github.com/tomerach/EasyVol-SWE-Project/issues/40) - 2 points.
 - [ ] [#44 - Organization Dashboard - Implement "Finished 40 hours of volunteering"](https://github.com/tomerach/EasyVol-SWE-Project/issues/44)- 4 Points.
 - [ ] [#46 - Client Review - Add "Select all" button to admin's dashboard](https://github.com/tomerach/EasyVol-SWE-Project/issues/46) - 2 Points.
 - [ ] [#49 - Organization Dashboard - Implement DB connection to the feedback form](https://github.com/tomerach/EasyVol-SWE-Project/issues/49) - 3 Points.
 - [ ] [#50 - Admin Dashboard - View all the volunteer's feedback](https://github.com/tomerach/EasyVol-SWE-Project/issues/50) - 5 Points.
 - [ ] [#51 - **TESTING** - Re-arrange the matching tags ](https://github.com/tomerach/EasyVol-SWE-Project/issues/51) - 4 Points.
-- [ ] [#13 - **TESTING** - Re-arrange the matching tags ](https://github.com/tomerach/EasyVol-SWE-Project/issues/51) - 4 Points.
+- [ ] [##54 - **TESTING** - GUI testing ](https://github.com/tomerach/EasyVol-SWE-Project/issues/#54) - 4 Points.
+
+
+
 
 **Total Points: 28**
 
