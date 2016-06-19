@@ -59,8 +59,8 @@ Master SCRUM, Team
 ### Issues during Iteration 4: 
 ![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/public/Docs/Project%20Docs/Huboard%20Pics/Iter3After.PNG)<br/>
 
-### Issues after Iteration 4:
-![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/public/Docs/Project%20Docs/Huboard%20Pics/Iter3After.PNG)<br/>
+### Issues after Iteration 4: need to finish than picture easy
+
 
 ## Team Meetings
 Start-Iteration Meeting
@@ -98,9 +98,8 @@ Until now we have finished 148 points out of the total of 148. The project is fi
 
 ### Iteration Conclusion:
 
-* Print functionality is working.
-*'Student finished 40 hours of volunteering' functionality is working.
 
+*We finished all of the tasks that we planned for the iteration.
 * The planning of the iteration was quite good and had implemented well. 
 
 ### Project conclusion  
