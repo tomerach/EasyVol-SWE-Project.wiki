@@ -97,7 +97,7 @@ All the features has been tested manually via GUI (All is GUI functionality):
 
 
 ### Code Review:
-TODOO!!!!
+* amitayben:[Commit comment](https://github.com/tomerach/EasyVol-SWE-Project/commit/f09a8cdd641631f83efca0f2e2cd278f5ce02497#commitcomment-17926008)
  
 
 ## Client Feedback:
