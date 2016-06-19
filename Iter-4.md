@@ -132,4 +132,4 @@ Until now we have finished 153 points out of the total of 153. The project is fi
 * Team meeting and client meeting was very useful and effective.
 * The planning of the iteration was quite good and had implemented well. 
 
-# [Project conclusion](https://github.com/tomerach/EasyVol-SWE-Project/wiki/Project-Summary)
+# [Project conclusions](https://github.com/tomerach/EasyVol-SWE-Project/wiki/Project-Summary)
