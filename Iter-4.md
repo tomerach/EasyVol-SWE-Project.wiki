@@ -61,6 +61,15 @@ Master SCRUM, Team
 
 ### Issues after Iteration 4: need to finish than picture easy
 
+### Printing button:
+
+### "Completed 40 hours" option:
+
+### "Select all" button:
+
+### "View feedback" option:
+
+
 
 ## Team Meetings
 Start-Iteration Meeting
