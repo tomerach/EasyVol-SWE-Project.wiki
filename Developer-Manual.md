@@ -27,8 +27,8 @@ The code is an open-sourced code, under the copyright of "[Azrieli - Jerusalem C
 
 ### Checking
 
-To check yourself just use the instructions to run the server locally (**Compilation & Running** section) and check your changes.
-1. Clone the source code using `git clone https://github.com/tomerach/EasyVol-SWE-Project.git`
+To check yourself just use the instructions to run the server locally (**Compilation & Running** section) and check your changes.<br/>
+1. Clone the source code using <br/>`git clone https://github.com/tomerach/EasyVol-SWE-Project.git`<br/>
 2. Add your changes and check them locally.
 
 ### Bugs
