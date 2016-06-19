@@ -26,7 +26,7 @@ points rate are between 1-10
 - [ ] [#50 - Admin Dashboard - View all the volunteer's feedback](https://github.com/tomerach/EasyVol-SWE-Project/issues/50) - 5 Points.
 - [ ] [#51 - **TESTING** - Re-arrange the matching tags ](https://github.com/tomerach/EasyVol-SWE-Project/issues/51) - 4 Points.
 
-**Total Points: 27**
+**Total Points: 24**
 
 ### Roles:
 
