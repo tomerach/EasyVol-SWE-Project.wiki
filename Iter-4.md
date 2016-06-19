@@ -132,23 +132,4 @@ Until now we have finished 153 points out of the total of 153. The project is fi
 * Team meeting and client meeting was very useful and effective.
 * The planning of the iteration was quite good and had implemented well. 
 
-
-
-# [Project conclusion]
-* The team worked together great with good chemistry which made the working environment very easy to work.
-
-* The project was very interesting to work on and for a good cause which made the team work harder.
-
-* We have achieved all of our goals for the app including extra features that the client asked specifically.
-
-* In the project we had a good experience with managing a project from scratch. 
-
-* In the project we had a good experience with dealing with costumer which have its own requirement.
-
-* We had some problems along the way both from the costumer's side and in the coding side and we managed to fix them all.
-
-* We managed to achieve our main goal- creating an easy to use app for the volunteers recruitment team in "Mevaseret Zion" 
-by implementing the "matching algorithm".
-
-* We had a good experience with sharing a code using Github. 
- 
+# [Project conclusion](https://github.com/tomerach/EasyVol-SWE-Project/wiki/Project-Summary)
