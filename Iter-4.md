@@ -83,11 +83,11 @@ View iteration result.
 ### Tests:
 All the features has been tested manually via GUI (All is GUI functionality):
 * BUGS from previous iteration - **Success**
-* Signin as organization with given username and password - **Success**
-* Signaling "Started volunteering" - **Success**
-* send an e-mail from Admin\Organization dashboard - **Success**
-* Find match to volunteer - **Success**
-* Assign volunteer to an organization - **Success** 
+* Testing print function - **Success**
+*  Implement "Finished 40 hours of volunteering" - **Success**
+* Add "Select all" button to admin's dashboard  - **Success**
+* Implement DB connection to the feedback form - **Success**
+
 
 ### Code Review:
 * tomerach: [Commit comment](https://github.com/tomerach/EasyVol-SWE-Project/commit/ff1848dc0aaa9dd38f26e1ab5af5930843c405a3)
@@ -102,12 +102,21 @@ The client is very satisfied from the result until now and the out-coming tasks.
 
 ### Finished until now:
 
-Until now we have finished 108 points out of the total of 126. The project is expected for be finish on time (4 Iterations),  No expectations of delay for now, all risks are being taking in an account.
+Until now we have finished 148 points out of the total of 148. The project is finished on time (4 Iterations).
 
 ### Iteration Conclusion:
 
 * The matching algorithm is working great.
 * The planning of the iteration was quite good and had implemented well. 
 
-### Next iteration
-* [Iteration 4](https://github.com/tomerach/EasyVol-SWE-Project/wiki/Iter-4)
+### Project conclusion  
+* The team worked together great with good chemistry which made the working environment very easy to work.
+*The project was very interesting to work on and for a good cause which made the team work harder.
+*We have achieved all of our goals for the app including extra features that the client asked specifically.
+*In the project we had a good experience with managing a project from scratch. 
+*In the project we had a good experience with dealing with costumer which have its own requirement.
+*We had some problems along the way both from the costumer's side and in the coding side and we managed to fix them all.
+*We managed to achieve our main goal- creating an easy to use app for the volunteers recruitment team in "Mevaseret Zion" 
+by implementing the "matching algorithm".
+*We had a good experience with sharing a code using Github. 
+ 
