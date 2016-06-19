@@ -105,6 +105,7 @@ Until now we have finished 149 points out of the total of 149. The project is fi
 
 ### Iteration Conclusion:
 
+* We have added information security features in the sign in stage.
 
 * We finished all of the tasks that we planned for the iteration.
 
