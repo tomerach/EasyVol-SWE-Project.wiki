@@ -58,6 +58,13 @@ To summarize the experience, the team members has taught a lot during the proces
    * We tested the application in the end of each iteration.
    * We reviewed each other code and results.
 
+##Project Reflection
+During the project we had some lessons for future:
+* The requirements document is highly valuable for **both sides**. After our 2nd iteration we wanted to use our client servers and the IT department refused to use our framework - We had to change our framework to meet IT's requirements.<br/>The lesson is to assemble the requirements document in front of **all** the relevant departments.
+* The Agile approach for handling with such a project was a success. We will preserve this approach for our future team projects.
+* The MEAN stack principles are simple to learn, very efficient and highly progressive. The usage of those principles and platforms has lead us to reach the highest quality we had demanded.
+
+We are planing to continue developing this application as volunteers, and to add more future features. The code will stay open sourced :) 
 
 ### Project Documents
 - [Project Idea](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/public/Docs/Project%20Docs/easyVol.docx) ([Presentation](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/public/Docs/Project%20Docs/easyVol%20Presentation.pptx))
