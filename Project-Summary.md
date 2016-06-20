@@ -15,7 +15,9 @@ While working on the project, we have conducted a continuous communications with
 We received a lot of positive feedbacks and a few negative feedbacks about the developing process and about some points of view about the future development. The negative feedbacks has improved and every step on the process has approved by the client in order to get the best result and to satisfy both sides.<br/>
 To summarize the experience, the team members has taught a lot during the process about the technological side, as well as the social and administrative side combined.
 
-
+## Security
+On our project we have experienced some security issues along the way. A main issue that has become to a major milestone in our project was to hide the sign in credentials for the Admin user from the code itself, since our code is an open source code that visible to everyone. We got a review from our lecturer about that and we have fixed that security issue by moving the hard coded credentials into the DB. Now, the authentication process is on the server side and no one can see those credentials.<br/>
+Our application is an absolute SPA (Single Page Application). User can't move between pages unless he use the application GUI.
 
 ## Project Conclusions
 
