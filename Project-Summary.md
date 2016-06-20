@@ -28,7 +28,7 @@ To summarize the experience, the team members has taught a lot during the proces
    * Developing with MEAN stack principles:<br/>
    1) NodeJS - Server Side<br/>
    2) MongoDB - Non SQL database<br/>
-   3) Angular - For client side (we decided to not use it but we had a great experience with it)<br/>
+   3) Angular - For client side (we decided not to use it but we had a great experience with it)<br/>
    * Using external frameworks - [**Materialize Css**](http://materializecss.com/) in our case.
 
 ### Team Conclusions
@@ -42,8 +42,23 @@ To summarize the experience, the team members has taught a lot during the proces
 * We had some problems along the way, both from the costumer's side and from the team's side -We managed to fix them all.
 * We managed to achieve our main goal.
 
+### Sticking In The Team Values
+> **Team Values:** <br/>
+* **_"Customer Orientation"_** - Listen and respond to our costumers, suppliers and stakeholders.<br/>
+* **_"Results Orientation_"** - Set challenging and competitive goals.<br/>
+* **_"Quality"_** - Achieve the highest standards of excellence!<br/>
 
- 
+* _"Customer Orientation"_ - We had conducted several team-client meetings that included:<br/>
+   * Detailed and precise [SRS](https://github.com/tomerach/EasyVol-SWE-Project/wiki/SRS) (Software Requirements Specification) to meet client's demands.
+   * We had presented an initial prototype and a future plan to our client in order to discuss the final product.
+   * We had worked with our client side by side, with full mutual cooperation through all the period.
+* _"Results Orientation"_ - We had set a challenging and competitive goals:
+   * We decided create an application with a fresh look, that why we didn't work with Angular - We had worked with new cool design framework (Materialize Css)
+* _"Quality"_ - We preformed the next to ensure the highest quality:
+   * We tested the application in the end of each iteration.
+   * We reviewed each other code and results.
+
+
 ### Project Documents
 - [Project Idea](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/public/Docs/Project%20Docs/easyVol.docx) ([Presentation](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/public/Docs/Project%20Docs/easyVol%20Presentation.pptx))
 - [Project Inception](https://github.com/tomerach/EasyVol-SWE-Project/wiki/inception)
