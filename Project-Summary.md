@@ -22,7 +22,7 @@ To summarize the experience, the team members has taught a lot during the proces
 ### Academic Conclusions
 
 * We had an experience with Version Control System using Github.
-* We had an experience with protect management and issues management.
+* We had an experience with project management and issues management.
 * We had an experience with Agile approach.
 * We had learned a lot of new technologies:
    * Developing with MEAN stack principles:<br/>
